@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Build
+dist/
+*.js.map
+*.d.ts.map
+
+# Logs
+*.log
+logs/
+memory/
+
+# Test
+coverage/
+*.test.ts
+*.spec.ts
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Test output
+test-target/
+test-target-i18n/
+*.tgz
